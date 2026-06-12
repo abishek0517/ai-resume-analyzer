@@ -17,4 +17,4 @@ Thumbs.db
 .DS_Store
 
 # PDF resumes (sample uploads)
-*_Resume.pdf
+*.pdf
